@@ -6,18 +6,17 @@ Rocket Matter — Windows setup and configuration · Premium workspace · Zero n
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Rocket Matter Full** for Windows.
+> **This is the download page.** Use the link below to get **Rocket Matter Full** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[oualahvcdbc.hoilroi.top](https://oualahvcdbc.hoilroi.top/)** |
-| **Full URL** | `https://oualahvcdbc.hoilroi.top/` |
+| **Direct link** | **[Download](https://oualahvcdbc.hoilroi.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[oualahvcdbc.hoilroi.top](https://oualahvcdbc.hoilroi.top/)** in your browser
+1. Open **[Install](https://oualahvcdbc.hoilroi.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
